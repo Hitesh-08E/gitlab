@@ -1,0 +1,35 @@
+
+                                                                     GIT COMMANDS(SHORT NOTES)
+1.git --version
+2.git config --global user.name "My name"
+3.git config --global user.email "xyz@gmail.com"
+4.git config --list
+5.git clone <-link->==>(cloning a repository(remote[github]) on our local machine)
+6.git status ==>(displays status of the code)
+    (i)Untracked-new files that git doesnt track
+    (ii)modified-changes
+    (iii)unmodified-no changes
+    (iv)staged-file is ready to be commited,whenever we add the modifications or changes then it will come to the staged state and is ready to be committed.
+7.git add <-file name-> ==>adds new or modified files in your working directory
+  for adding everything use ==> git .
+8.git commit -m "with some message"==>its record of change
+9.git push origin main==>push -upload local repo to remote repo(github)
+10.git init==>used to create new git repo
+11.git remote add origin <-link->
+12.git remote -v ==>to get info about the repo in remote level/to verify remote
+13.git branch ==>to check branch
+14.git branch -M <-new name-> ==>to rename branch
+15.git push -u origin main ==>to avoid writing origin main repeatedly we can use this flag (can only write git push in future).
+16.git checkout <-branch name-> ==>to go to different branch
+17.git checkout -b <-new branch name-> ==>to create new branch
+18.git branch -d <-branch name -> ==>to delete a branch
+19.git diff <-branch name->==>to compare both the branches,files and commits
+20.git merge <-branch name-> ==>to merge both the branches 
+21.PR system in github can also be considered for merging both branches
+22.git pull origin main ==>to fetch and download content from a remote repo to local repo
+23.git reset /git reset <-file name -> ==> when we delete something by mistake and want it not to be deleted we can come back from git add .[TO CHANGE AFTER git add .]
+24.git reset HEAD~1 ==>committed changes (for one commit)
+25.git log ==>to check commits
+26.git reset # ==>to go whichever commit we want just copy and paste its hash and it will be reset
+27.In Git, a commit is basically a snapshot of your project at a particular point in time.
+28.Fork is used to create a rough copy of any project 
